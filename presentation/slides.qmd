@@ -1,0 +1,68 @@
+---
+title: "Presentation Title"
+subtitle: "Subtitle or Context"
+author: "Your Name"
+date: last-modified
+date-format: "MMMM D, YYYY"
+---
+
+## Agenda
+
+- Topic 1
+- Topic 2
+- Topic 3
+- Questions
+
+## Key Concepts
+
+Main idea or framing for the audience.
+
+- Point one with supporting detail
+- Point two with supporting detail
+- Point three with supporting detail
+
+::: aside
+Additional context or a citation.
+:::
+
+## Workflow Overview
+
+```{mermaid}
+flowchart LR
+    A[Input] --> B[Process]
+    B --> C[Output]
+```
+
+## Code Example
+
+:::: {.panel-tabset}
+
+### Python
+
+```python
+import pandas as pd
+
+df = pd.read_csv("data.csv")
+print(df.describe())
+```
+
+### R
+
+```r
+df <- read.csv("data.csv")
+summary(df)
+```
+
+::::
+
+## Summary
+
+- Takeaway 1
+- Takeaway 2
+- Takeaway 3
+
+## Questions?
+
+Thank you for listening.
+
+**Contact:** your.email@university.edu
